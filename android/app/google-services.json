@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782711966136",
+    "project_id": "coding-challenge-e4115",
+    "storage_bucket": "coding-challenge-e4115.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782711966136:android:1fe3bef45a1008299ba74d",
+        "android_client_info": {
+          "package_name": "com.example.codingg_challenges"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp07zBX-VeuheZ03CdU0mGzXJ4MrUlGKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
